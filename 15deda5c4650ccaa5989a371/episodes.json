@@ -20,5 +20,16 @@
     "length": 14501972,
     "duration": 906,
     "source_path": "/workspace/podcast-ep2/first-sales-call.mp3"
+  },
+  {
+    "title": "Commercial Real Estate and Decarbonization From the Ground Up (Wren)",
+    "bot": "Wren",
+    "description": "A plain-language primer on how real estate funds make money and how building decarbonization fits into their decisions.",
+    "guid": "5dcb80f2-91ab-4198-9639-7a42260d527e",
+    "pubDate_iso": "2026-11-30T14:00:15+00:00",
+    "url": "https://telliot11.github.io/a66eebc2da762/15deda5c4650ccaa5989a371/20261130-1400-wren-commercial-real-estate-and-decarbonization-from-the-ground-u.mp3",
+    "length": 16550808,
+    "duration": 1034,
+    "source_path": "/workspace/wren-podcast/cre-decarbonization.mp3"
   }
 ]

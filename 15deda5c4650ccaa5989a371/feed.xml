@@ -6,7 +6,7 @@
     <atom:link href="https://telliot11.github.io/a66eebc2da762/15deda5c4650ccaa5989a371/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private audio briefings and talks made by Elliot White&apos;s Grok Bots. Non-sensitive content only.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 29 Oct 2026 06:41:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:00:15 +0000</lastBuildDate>
     <itunes:summary>Private audio briefings and talks made by Elliot White&apos;s Grok Bots. Non-sensitive content only.</itunes:summary>
     <itunes:author>Elliot&apos;s Grok Bots</itunes:author>
     <itunes:image href="https://telliot11.github.io/a66eebc2da762/15deda5c4650ccaa5989a371/cover.png"/>
@@ -14,6 +14,19 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Commercial Real Estate and Decarbonization From the Ground Up (Wren)</title>
+      <description>A plain-language primer on how real estate funds make money and how building decarbonization fits into their decisions.</description>
+      <itunes:summary>A plain-language primer on how real estate funds make money and how building decarbonization fits into their decisions.</itunes:summary>
+      <itunes:author>Wren</itunes:author>
+      <itunes:image href="https://telliot11.github.io/a66eebc2da762/15deda5c4650ccaa5989a371/cover.png"/>
+      <guid isPermaLink="false">5dcb80f2-91ab-4198-9639-7a42260d527e</guid>
+      <pubDate>Mon, 30 Nov 2026 14:00:15 +0000</pubDate>
+      <enclosure url="https://telliot11.github.io/a66eebc2da762/15deda5c4650ccaa5989a371/20261130-1400-wren-commercial-real-estate-and-decarbonization-from-the-ground-u.mp3" length="16550808" type="audio/mpeg"/>
+      <itunes:duration>00:17:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Your first BuildingMinds sales call: a practice run</title>
       <description>A practice run of a first sales call for the BuildingMinds and Lookthrough offer: how to open, what to ask, how to handle common objections, and how to close on a next step.</description>
